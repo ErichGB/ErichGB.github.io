@@ -5,7 +5,7 @@
   "description": "Personal Web Site",
   "main": "index.js",
   "devDependencies": {
-    "@tailwindcss/postcss": "4.1.12",
+    "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.16",
     "alpinejs": "3.14.9",
     "concurrently": "10.0.6",
